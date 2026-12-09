@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "description": "Pinned inputs for vendor/ignore.js. Rebuild it with scripts/vendor.sh.",
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "ignore": "7.0.17"
+  }
+}

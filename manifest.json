@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "PR File Filter for GitHub",
+  "version": "1.0.3",
+  "description": "Hide changed files by name or path, or show only the matches. Rules and view are saved per repository.",
+  "permissions": ["storage"],
+  "background": { "service_worker": "settings.js" },
+  "content_scripts": [{
+    "matches": ["https://github.com/*"],
+    "js": ["vendor/ignore.js", "comparison.js", "github.js", "panel.js", "content.js"],
+    "css": ["filter.css"],
+    "run_at": "document_idle"
+  }]
+}
