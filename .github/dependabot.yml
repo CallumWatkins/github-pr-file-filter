@@ -1,0 +1,19 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directories:
+      - /
+      - /.github/actions/*
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+
+  # These pull requests fail the vendor check until scripts/vendor.sh has been
+  # run on the branch and the rebuilt bundle committed.
+  - package-ecosystem: npm
+    directory: /vendor
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
