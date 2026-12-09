@@ -1,8 +1,10 @@
 # PR File Filter for GitHub
 
-Hide files by name or path on a GitHub pull request’s **Files changed** tab. Review the implementation first, then invert the filter to see the tests. The file tree, diffs and visible line totals follow the same selection.
+Hide files by name or path on a GitHub pull request’s **Files changed** tab. Review the interesting code first, then invert the filter to see the tests. The file tree, diffs, and visible line totals all match the filters.
 
 [Download the latest extension ZIP](https://github.com/CallumWatkins/github-pr-file-filter/releases/latest/download/github-pr-file-filter.zip)
+
+<img width="695" height="540" alt="Annotated screenshot" src="https://github.com/user-attachments/assets/5a8e550e-6a19-4c71-91ae-ff6c9f694924" />
 
 ## Install in Chrome
 
